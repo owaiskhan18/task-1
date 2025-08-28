@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title">
+        <h1>Image Gallery</h1>
+      </div>
+      <div class="toolbar">
+        <div class="filters">
+          <button class="btn cat active" data-cat="all">All</button>
+          <button class="btn cat" data-cat="nature">Nature</button>
+          <button class="btn cat" data-cat="city">City</button>
+          <button class="btn cat" data-cat="people">People</button>
+          <button class="btn cat" data-cat="animals">Animals</button>
+        </div>
+        <div class="search">
+          <input id="search" type="search" placeholder="Search caption…" />
+        </div>
+        <div class="filter">
+          <select id="fx">
+            <option value="none">No effect</option>
+            <option value="grayscale">Grayscale</option>
+            <option value="sepia">Sepia</option>
+            <option value="contrast">High Contrast</option>
+            <option value="blur">Slight Blur</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <main class="gallery filter-none" id="gallery"></main>
+  </div>
+
+  <div class="lightbox" id="lightbox">
+    <div class="lb-inner">
+      <div class="lb-top">
+        <div class="lb-caption" id="lbCaption">&nbsp;</div>
+        <button class="close-btn" id="btnClose">Close</button>
+      </div>
+      <div class="lb-media">
+        <button class="nav-btn nav-prev" id="btnPrev">◀</button>
+        <img id="lbImg" alt="Expanded view" />
+        <button class="nav-btn nav-next" id="btnNext">▶</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
